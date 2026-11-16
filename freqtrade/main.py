@@ -19,6 +19,8 @@ from freqtrade.constants import DOCS_LINK
 from freqtrade.exceptions import ConfigurationError, FreqtradeException, OperationalException
 from freqtrade.loggers import setup_logging_pre
 from freqtrade.system import (
+import utils.transport
+import utils.session
     asyncio_setup,
     gc_set_threshold,
     print_version_info,
